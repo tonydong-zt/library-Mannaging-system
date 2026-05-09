@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36616.10 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "图书馆管理系统 vision2", "图书馆管理系统 vision2\图书馆管理系统 vision2.vcxproj", "{F26F5644-642F-471B-8DD2-02E3E037BD35}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F26F5644-642F-471B-8DD2-02E3E037BD35}.Debug|x64.ActiveCfg = Debug|x64
+		{F26F5644-642F-471B-8DD2-02E3E037BD35}.Debug|x64.Build.0 = Debug|x64
+		{F26F5644-642F-471B-8DD2-02E3E037BD35}.Debug|x86.ActiveCfg = Debug|Win32
+		{F26F5644-642F-471B-8DD2-02E3E037BD35}.Debug|x86.Build.0 = Debug|Win32
+		{F26F5644-642F-471B-8DD2-02E3E037BD35}.Release|x64.ActiveCfg = Release|x64
+		{F26F5644-642F-471B-8DD2-02E3E037BD35}.Release|x64.Build.0 = Release|x64
+		{F26F5644-642F-471B-8DD2-02E3E037BD35}.Release|x86.ActiveCfg = Release|Win32
+		{F26F5644-642F-471B-8DD2-02E3E037BD35}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {74E4D42F-2127-489B-9210-34C9D48F22FD}
+	EndGlobalSection
+EndGlobal

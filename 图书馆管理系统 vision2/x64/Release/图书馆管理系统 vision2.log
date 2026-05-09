@@ -1,0 +1,11 @@
+﻿  Book.cpp
+  BorrowRecord.cpp
+  LibraryManager.cpp
+  main.cpp
+  Review.cpp
+  User.cpp
+  正在生成代码
+  Previous IPDB not found, fall back to full compilation.
+  All 628 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  已完成代码的生成
+  图书馆管理系统 vision2.vcxproj -> D:\C++solution\算法\图书馆管理系统 vision2\x64\Release\图书馆管理系统 vision2.exe
